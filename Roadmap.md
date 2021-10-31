@@ -1,0 +1,57 @@
+# Roadmap
+
+## Backend
+
+- [ ] Trading
+  - [x] Inventory
+  - [x] Exchange
+  - [ ] Market economics
+- [ ] Companies
+  - [x] Production
+    - [x] Assignments
+  - [x] Employees
+  - [x] Carts
+  - [ ] AI
+    - [x] Production AI
+    - [x] Cart AI
+    - [ ] Investment AI
+  - [ ] Special Functions
+- [ ] Politics
+  - [ ] Offices
+  - [ ] Elections
+- [ ] Characters
+  - [x] Finances
+  - [ ] Skills
+  - [ ] Status
+  - [ ] Relations
+  - [ ] Duels
+  - [ ] Marriage
+  - [ ] Family
+  - [ ] Illnesses
+  - [ ] Death
+  - [ ] AI
+- [ ] Justice
+  - [ ] Crimes
+  - [ ] Spies
+  - [ ] Evidence
+  - [ ] Trials
+- [ ] Buildings
+  - [ ] House Upgrades
+  - [ ] Company Upgrades
+  - [ ] Improvements
+- [ ] Homes
+  - [ ] Rooms
+- [ ] City generation
+  - [ ] Basic layout
+  - [ ] Building
+  - [ ] Population
+- [x] Entities
+  - [x] Pathfinding
+- [ ] Combat
+- [ ] Consumables
+- [ ] Catastrophes
+  - [ ] Plague
+  - [ ] Fire
+- [ ] General
+  - [ ] Savegames
+  - [x] Time
