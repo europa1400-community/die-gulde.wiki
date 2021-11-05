@@ -5,7 +5,7 @@
 * [Roadmap](Roadmap)
 
 * [City](City)
-** [Company](Company)
-** [Worker Home](Worker Home)
+  * [Company](Company)
+  * [Worker Home](WorkerHome)
 
 * [Time](Time)
