@@ -11,14 +11,9 @@
 <details open>
 <summary>Components</summary>
 
-<details open>
-<summary>City</summary>
-
 * [City](City)
-* [Company](Company)
-* [Worker Home](WorkerHome)
-
-</details>
+  * [Company](Company)
+  * [Worker Home](WorkerHome)
 
 * [Time](Time)
 
