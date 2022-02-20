@@ -11,9 +11,14 @@
 <details closed>
 <summary>Components</summary>
 
-* [[City]]
-  * [[Company]]
-  * [[Worker Home]]
+  <details closed>
+
+  * [[City]]
+    * [[Company]]
+    * [[Worker Home]]
+
+  </details>
+
 * [[Time]]
 
 </details>
