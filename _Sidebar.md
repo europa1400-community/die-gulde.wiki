@@ -6,6 +6,7 @@
 * [[Folder Structure]]<br>
 * [[Project Structure]]<br>
 </details>
+<details closed>
 
 * [Roadmap](Roadmap)
 
