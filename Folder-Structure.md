@@ -1,6 +1,4 @@
-# Folder Structure
-
-> Project folders and files explained
+> Folders and files explained
 
 **Main Folder**
 ```
