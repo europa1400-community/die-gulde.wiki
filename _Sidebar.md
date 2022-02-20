@@ -1,22 +1,19 @@
 [[Home]]<br>
 
 <details open>
-<summary>Project Layout</summary>
+<summary>Getting Started</summary>
 
 * [[Folder Structure]]<br>
 * [[Project Structure]]<br>
+* [[Roadmap]]<br>
 </details>
+
 <details closed>
-
-* [Roadmap](Roadmap)
-
-<details open>
 <summary>Components</summary>
 
-* [City](City)
-  * [Company](Company)
-  * [Worker Home](WorkerHome)
-
-* [Time](Time)
+* [[City]]
+  * [[Company]]
+  * [[Worker Home]]
+* [[Time]]
 
 </details>
