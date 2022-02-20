@@ -14,7 +14,6 @@
 * [[City]]
   * [[Company]]
   * [[Worker Home]]
-
 * [[Time]]
 
 </details>
