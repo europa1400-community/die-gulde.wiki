@@ -2,6 +2,7 @@
 
 <details open>
 <summary>Project Layout</summary>
+
 * [[Folder Structure]]<br>
 * [[Project Structure]]<br>
 </details>
