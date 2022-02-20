@@ -1,5 +1,9 @@
 # Table of Content
 
+* [Project Layout](Project-Layout)
+  * [Folder Structure](Folder-Structure)
+  * [Project Structure](Project-Structure)
+
 * [Home](Home)
 
 * [Roadmap](Roadmap)
