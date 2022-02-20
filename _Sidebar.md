@@ -14,7 +14,6 @@
 <summary>Library<summary>
 
 * Components
-  
   * Buildings
     * [[BuildingComponent]]
   * Carts
@@ -60,5 +59,4 @@
     * [[TimeComponent]]
   * WorkerHomes
     * [[WorkerHomeComponent]]
-
 </details>
