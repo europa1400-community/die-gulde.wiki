@@ -1,15 +1,25 @@
-# Table of Content
+[[Home]]<br>
 
-* **Project Layout**
-  * [Folder Structure](Folder-Structure)
-  * [Project Structure](Project-Structure)
-
-* [Home](Home)
+<details open>
+<summary>Project Layout</summary>
+* [[Folder Structure]]<br>
+* [[Project Structure]]<br>
+</details>
 
 * [Roadmap](Roadmap)
 
+<details open>
+<summary>Components</summary>
+
+<details open>
+<summary>City</summary>
+
 * [City](City)
-  * [Company](Company)
-  * [Worker Home](WorkerHome)
+* [Company](Company)
+* [Worker Home](WorkerHome)
+
+</details>
 
 * [Time](Time)
+
+</details>
