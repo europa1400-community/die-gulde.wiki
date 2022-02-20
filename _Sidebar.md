@@ -11,7 +11,7 @@
 </details>
 
 <details closed>
-<summary>Library<summary>
+<summary>Library</summary>
 
 * Buildings<br>
   * [[BuildingComponent]]<br>
