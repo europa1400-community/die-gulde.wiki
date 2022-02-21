@@ -1,5 +1,5 @@
 
-> The main Unity project structure explained
+> Unity project structure explained
 
 **_Project folder**
 ```
