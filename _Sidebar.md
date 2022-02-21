@@ -13,6 +13,12 @@
 <details closed>
 <summary>Library</summary>
 
+* Architecture and Patterns<br>
+  * [[Components]]<br>
+  * [[TypeObjects]]<br>
+  * [[Generatables]]<br>
+  * [[Factories]]<br>
+  * [[Builders]]<br>
 * Buildings<br>
   * [[BuildingComponent]]<br>
 * Carts<br>
