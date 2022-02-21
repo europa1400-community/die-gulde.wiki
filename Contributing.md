@@ -11,4 +11,5 @@ Contributing works as follows:<br>
 5. Open the `src` folder with Unity Hub and select the correct Editor version (2021.1.17f1)
 
 Now you can work on anything you want!<br>
-It's recommended to start by reading the wiki and taking a look at any open [issues](https://github.com/EuleMitKeule/die-gulde/issues).
+It's recommended to start by reading the wiki and taking a look at any open [issues](https://github.com/EuleMitKeule/die-gulde/issues).<br>
+If you have finished your work feel free to open a [Pull Request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)!
