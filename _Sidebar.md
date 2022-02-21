@@ -5,6 +5,7 @@
 <details open>
 <summary>Getting Started</summary>
 
+* [[Contributing]]<br>
 * [[Folder Structure]]<br>
 * [[Project Structure]]<br>
 * [[Roadmap]]<br>
