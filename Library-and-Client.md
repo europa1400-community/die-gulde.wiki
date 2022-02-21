@@ -16,5 +16,4 @@ The game is split into two main assemblies, GuldeLib and GuldeClient.<br>
 
 Interaction between the assemblies works by the use of the [Observer Pattern](https://gameprogrammingpatterns.com/observer.html).<br>
 
-We use the `event` keyword integrated to C# to provide a way for the GuldeClient to react to anything that happens in the GuldeLib simulation.<br>
-For example when [Entities](EntityComponent) are moving, their changed position is provided via the `EntityComponent.PositionChanged` event so the GuldeClient is able to alter the graphical representation as needed without having to access the `EntityComponent.Position` property directly.
+We use the `event` keyword integrated to C# to provide a way for the GuldeClient to react to anything that happens in the GuldeLib simulation. For example when [Entities](EntityComponent) are moving, their changed position is provided via the `EntityComponent.PositionChanged` event so the GuldeClient is able to alter the graphical representation as needed without having to access the `EntityComponent.Position` property directly.
