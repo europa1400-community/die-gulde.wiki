@@ -13,7 +13,9 @@
 <details closed>
 <summary>Library</summary>
 
-* Architecture and Patterns<br>
+* Architecture
+  * [[Library and Client]]
+* Design Patterns<br>
   * [[Components]]<br>
   * [[TypeObjects]]<br>
   * [[Generatables]]<br>
