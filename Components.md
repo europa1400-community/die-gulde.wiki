@@ -10,3 +10,5 @@ In GuldeLib Components are implemented following some paradigms:
 
 Furthermore Components are able to implement [Unity event functions](https://docs.unity3d.com/Manual/ExecutionOrder.html), namely `Awake`, `Start` and `Update`.<br>
 They are used for initialization logic and access to the main game update loop.
+
+Components inherit from `UnityEngine.MonoBehaviour` and are suffixed with `Component`.
