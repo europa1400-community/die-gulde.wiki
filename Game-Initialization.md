@@ -1,6 +1,6 @@
 > The game initialization process explained
 
-When a new game of Gulde is created and initiated by the GuldeLib, the following steps are being executed.
+When a new game of Gulde is initiated by the GuldeLib, the following steps are being executed.
 
 ### 1. Generation
 
