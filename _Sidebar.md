@@ -11,7 +11,7 @@
 * [[Roadmap]]
 </details>
 
-<details closed>
+<details open>
 <summary>Library</summary>
 
 * Architecture
