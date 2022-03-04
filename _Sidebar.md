@@ -24,8 +24,8 @@
   * [[Factories]]
   * [[Builders]]
 * Objects
-  * Maps
-  * Locations
-  * Entities
+  * [[Maps]]
+  * [[Locations]]
+  * [[Entities]]
 
 </details>
