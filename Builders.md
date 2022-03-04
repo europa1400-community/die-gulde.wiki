@@ -1,4 +1,4 @@
-Builders are [[TypeObjects]] accompanying helper classes that allow for easy creation of instances of TypeObjects.<br>
+Builders are [TypeObject](TypeObjects) accompanying helper classes that allow for easy creation of instances of TypeObjects.<br>
 The implementation follows the [Builder](https://www.youtube.com/watch?v=zH2cz1o9Vsg) design pattern.
 They are mainly used to create data objects for unit tests, but may also be used to simplify syntax in library code.
 
