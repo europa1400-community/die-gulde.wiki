@@ -23,4 +23,9 @@
   * [[Generatables]]
   * [[Factories]]
   * [[Builders]]
+* Objects
+  * Maps
+  * Locations
+  * Entities
+
 </details>
