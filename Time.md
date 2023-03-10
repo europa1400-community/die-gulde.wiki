@@ -1,3 +1,0 @@
-# Time
-
-## Time Speed
