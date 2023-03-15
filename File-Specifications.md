@@ -1,6 +1,6 @@
 ## Data/A_Geb.dat
 
-Contains x blocks of buildings.
+Contains x blocks of buildings.<br>
 Length of one struct: 589 Bytes
 
 | Position | Length | Type | Description |
@@ -13,7 +13,7 @@ Length of one struct: 589 Bytes
 
 ## Data/A_Obj.dat
 
-Contains x blocks of building extensions.
+Contains x blocks of building extensions.<br>
 Length of one struct: 65 Bytes
 
 | Position | Length | Type | Description |
@@ -53,7 +53,34 @@ Length: 64 Bytes * Sound Count
 
 ### Sound Data
 
-Format: RIFF WAVE or MP3 (in case of fanfaren.sbf)
-Length: Can be determined by Relative Start Address or RIFF WAVE Header.
+Format: RIFF WAVE or MP3 (in case of fanfaren.sbf)<br>
+Length: Can be determined by Relative Start Address or RIFF WAVE Header.<br>
 
 Some RIFF WAVE files include a `fact` header, which probably means they are compressed.
+
+## gfx/Gilde_add_on_german.gfx
+
+### GFX Header
+
+Length: 4 Bytes
+
+| Position | Length | Type | Description |
+| ---- | ------ | ---- | ----------- |
+| 0 | 4 | u32 | Graphics Count |
+
+### Graphics Header
+
+Length: 84 Bytes * Graphics Count
+
+| Position | Length | Type | Description |
+| ---- | ------ | ---- | ----------- |
+| 0 | 32 | ASCII | Graphics Name |
+| 48 | 4 | u32 | Relative Start Address |
+| 80 | 2 | u16 | Graphics Width |
+| 82 | 2 | u16 | Graphics Height |
+
+### Graphics Data
+
+Format: RGB<br>
+Length: Width * Height * 3 Bytes<br>
+> Offset?
