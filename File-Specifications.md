@@ -1,5 +1,3 @@
-# File Specifications
-
 ## Data/A_Geb.dat
 
 Contains x blocks of buildings.
