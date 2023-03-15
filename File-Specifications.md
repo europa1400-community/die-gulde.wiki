@@ -85,7 +85,7 @@ Format: RGB<br>
 Length: Width * Height * 3 Bytes<br>
 > Offset?
 
-### Resources/gamedata/saves/*.SAV
+## Resources/gamedata/saves/*.SAV
 
 Gzip compressed archives that contain the binary savegame file.
 Savegames files can be manipulated and reintroduced into the archive without breaking anything.
