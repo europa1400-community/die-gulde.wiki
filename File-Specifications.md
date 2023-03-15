@@ -28,3 +28,32 @@ Length of one struct: 65 Bytes
 | 56 | 2 | u16 | Object Price |
 | 60 | 2 | u16 | ? |
 
+## sfx/*.sbf
+
+Contain one or multiple sounds with a specified amount of variants.
+
+### SBF Header
+
+Length: 324 Bytes
+
+| Position | Length | Type | Description |
+| ---- | ------ | ---- | ----------- |
+| 0 | 304 | ASCII | SBF Name |
+| 308 | 4 | u32 | Sound Count |
+
+### Sound Header
+
+Length: 64 Bytes * Sound Count
+
+| Position | Length | Type | Description |
+| ---- | ------ | ---- | ----------- |
+| 0 | 4 | u32 | Relative Start Address |
+| 4 | 48 | ASCII | Sound Name |
+| 54 | 2 | u16 | Variant Count |
+
+### Sound Data
+
+Format: RIFF WAVE or MP3 (in case of fanfaren.sbf)
+Length: Can be determined by Relative Start Address or RIFF WAVE Header.
+
+Some RIFF WAVE files include a `fact` header, which probably means they are compressed.
