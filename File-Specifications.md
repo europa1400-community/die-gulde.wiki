@@ -75,14 +75,39 @@ Length: 84 Bytes * Graphics Count
 | Position | Length | Type | Description |
 | ---- | ------ | ---- | ----------- |
 | 0 | 32 | ASCII | Graphics Name |
-| 48 | 4 | u32 | Relative Start Address |
+| 48 | 4 | u32 | Shape Bank Start Address |
+| 56 | 4 | u32 | Shape Bank Size |
 | 80 | 2 | u16 | Graphics Width |
 | 82 | 2 | u16 | Graphics Height |
 
+### Shape Bank Header
+
+Length: Defined in Graphics Header Entry
+
+| Position | Length | Type | Description |
+| ---- | ------ | ---- | ----------- |
+| 0 | 8 | ASCII | "SHAPBANK" |
+| 42 | 2 | u16 | Number of Graphics |
+| 44 | 2 | u16 | Maximum Width |
+| 46 | 2 | u16 | Maximum Height |
+| 48 | 4 | u32 | Shape Bank Size (Same as defined in the Graphics Header)|
+| 69 | 4 | u32 | Graphics addresses relative to the Shape Bank Start Address |
+| .. | .. | .. | Repeating for the Number of Graphics defined at 0 |
+
 ### Graphics Data
+
+| Position | Length | Type | Description |
+| ---- | ------ | ---- | ----------- |
+| 0 | 4 | u32 | Size of the Graphics Data Block |
+| 6 | 2 | u16 | Width |
+| 10 | 2 | u16 | Height |
+| 46 | 4 | u32 | Number of Pixels |
+| 50 | 1 | u8 | Pixel Colors |
+| .. | .. | .. | Repeating for the Number of Pixel defined at 46 times 3 |
 
 Format: RGB<br>
 Length: Width * Height * 3 Bytes<br>
+Many graphics seem to have 4 pixels of padding at the beginning of each line. 
 > Offset?
 
 ## Resources/gamedata/saves/*.SAV
